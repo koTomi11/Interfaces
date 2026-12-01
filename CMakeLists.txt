@@ -10,7 +10,7 @@ add_library(Interfaces INTERFACE)
 target_include_directories(Interfaces INTERFACE ${CMAKE_CURRENT_SOURCE_DIR})
 
 
-add_custom_target(Interfaces SOURCES IRender.h IWindow.h)
+add_custom_target(Interfaces2 SOURCES IRender.h IWindow.h)
 
 target_include_directories(Interfaces INTERFACE
     ${CMAKE_CURRENT_SOURCE_DIR}
