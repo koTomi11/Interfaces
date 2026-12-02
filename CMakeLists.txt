@@ -11,6 +11,6 @@ project(Interfaces)
 
 add_custom_target(Interfaces SOURCES IRender.h IWindow.h ICommandLine.h)
 
-target_include_directories(Interfaces PUBLIC
+target_include_directories(Interfaces
     ${CMAKE_CURRENT_SOURCE_DIR}
 )
