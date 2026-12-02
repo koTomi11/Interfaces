@@ -7,10 +7,12 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 project(Interfaces)
 
 
+add_library(Interfaces INTERFACE
+    IRender.h
+    IWindow.h
+    ICommandLine.h
+)
 
-
-add_custom_target(Interfaces SOURCES IRender.h IWindow.h ICommandLine.h)
-
-target_include_directories(Interfaces
+target_include_directories(Interfaces INTERFACE
     ${CMAKE_CURRENT_SOURCE_DIR}
 )
