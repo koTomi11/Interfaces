@@ -8,12 +8,12 @@ struct Color
 	unsigned char m_r, m_g, m_b;
 	Color(unsigned char r, unsigned char g, unsigned char b) { m_r = r; m_g = g; m_b = b; }
 
-	static constexpr Color White{ return Color(255,255,255); }
-	static constexpr Color Black{ return Color(0,0,0); }
-	static constexpr Color Red{ return Color(255,0,0); }
-	static constexpr Color Green{ return Color(0,255,0); }
-	static constexpr Color Blue{ return Color(0,0,255); }
-	static constexpr Color Gray{ return Color(100,100,100); }
+	static  Color White(){ return Color(255,255,255); }
+	static  Color Black(){ return Color(0,0,0); }
+	static  Color Red(){ return Color(255,0,0); }
+	static  Color Green(){ return Color(0,255,0); }
+	static  Color Blue(){ return Color(0,0,255); }
+	static  Color Gray(){ return Color(100,100,100); }
 
 };
 
