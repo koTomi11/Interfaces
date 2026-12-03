@@ -13,5 +13,9 @@ public:
 
 	virtual int getMouseX() = 0;
 	virtual int getMouseY() = 0;
+	virtual int getWindowPosX() = 0;
+	virtual int getWindowPosY() = 0;
+
+	virtual void setWindowPos(int x, int y) = 0;
 
 };
