@@ -2,6 +2,21 @@
 
 #include <string>
 
+
+struct Color
+{
+	unsigned char m_r, m_g, m_b;
+	Color(unsigned char r, unsigned char g, unsigned char b) { m_r = r; m_g = g; m_b = b; }
+
+	static constexpr Color White{ return Color(255,255,255); };
+	static constexpr Color Black{ return Color(0,0,0); };
+	static constexpr Color Red{ return Color(255,0,0); };
+	static constexpr Color Green{ return Color(0,255,0); };
+	static constexpr Color Blue{ return Color(0,0,255); };
+	static constexpr Color Gray{ return Color(100,100,100); };
+
+};
+
 class IRender2d
 {
 	
@@ -27,5 +42,7 @@ public:
 	virtual void setPos(int x, int y) = 0;
 
 	virtual void endFrame() = 0;
+
+	void setColor(Color c) { setColor(c.m_r, c.m_g, c.m_b); }
 
 };
