@@ -7,6 +7,7 @@ struct Color
 {
 	unsigned char m_r, m_g, m_b;
 	Color(unsigned char r, unsigned char g, unsigned char b) { m_r = r; m_g = g; m_b = b; }
+	Color(){m_r = 0; m_g = 0; m_b = 0};
 
 	static  Color White(){ return Color(255,255,255); }
 	static  Color Black(){ return Color(0,0,0); }
