@@ -25,7 +25,7 @@ public:
 	virtual void initalize(int width, int height) = 0;
 
 	virtual unsigned int loadImage(std::string fileName) = 0;
-	virtual unsigned int loadFont(std::string fileName) = 0;
+	virtual unsigned int loadFont(std::string fileName, int size) = 0;
 
 	virtual unsigned int loadImage(unsigned char* pixels, int width, int height, int nComps) = 0;
 
@@ -37,9 +37,11 @@ public:
 	virtual void fillRect(int x, int y, int width, int height) = 0;
 	virtual void fillCircle(int x, int y, int r) = 0;
 
+	virtual void setFont(int fontId) = 0;
 	virtual void setColor(unsigned char r, unsigned char g, unsigned char b) = 0;
 	virtual void setLineWidth(int s) = 0;
 	virtual void setPos(int x, int y) = 0;
+	virtual int getStringLength(std::string str) = 0;
 
 	virtual void endFrame() = 0;
 
